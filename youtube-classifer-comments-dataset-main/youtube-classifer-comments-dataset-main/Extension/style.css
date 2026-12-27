@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  width: 300px;
+}
+select, button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+}
+#result {
+  margin-top: 10px;
+  max-height: 400px;
+  overflow-y: auto;
+  font-size: 14px;
+}
